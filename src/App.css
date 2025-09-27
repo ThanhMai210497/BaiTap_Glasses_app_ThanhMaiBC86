@@ -1,38 +1,66 @@
-.App {
+.app {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+  background: url("/public/glassesImage/background.jpg") center/cover no-repeat;
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  padding: 20px;
+}
+
+.title {
   color: white;
+  font-size: 30px;
+  margin-bottom: 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.model-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 20px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.model {
+  position: relative;
+  width: 250px;
+}
+
+.model-img {
+  width: 100%;
+}
+
+.glasses-overlay {
+  position: absolute;
+  top: 65px;
+  left: 55px;
+  width: 130px;
+  opacity: 0.8;
+}
+
+.glasses-info {
+  position: absolute;
+  bottom: 0;
+  background: rgba(255, 165, 0, 0.7);
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  text-align: left;
+}
+
+.glasses-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.glasses-list img {
+  width: 80px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.glasses-list img:hover {
+  border-color: orange;
 }
